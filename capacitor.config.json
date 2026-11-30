@@ -1,0 +1,13 @@
+{
+  "appId": "com.kenomicsalley.bayila",
+  "appName": "Bayila Snooker",
+  "webDir": "www",
+  "backgroundColor": "#071426",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#071426",
+    "allowMixedContent": false
+  }
+}
